@@ -1,0 +1,42 @@
+body {
+
+   
+    /*
+     background: radial-gradient(circle, #322538, #1f1f1f);
+    padding:75px;
+    font-size: 18px;
+    */
+}
+
+/*MENU*/
+
+.menu {
+    display: flex;
+
+}
+
+.menu ul {
+    display: flex;
+    gap: 10px;
+    flex-direction: row; /*Direção do menu da esquerda para direta lado a lado, tem a opção de usar com column que fica um embaixo do outro*/
+    flex-wrap: wrap;  /*Jogo o menu para baixo quando a página é encurtada*/
+    justify-content: flex-start;  /*O joga o menu para ficar lado a lado*/
+    align-items: center;  /*Alinha o menu no centro do BOX*/
+    list-style: none;  /*Retira as bolinhas antes de cada nome de menu*/
+}
+
+.menu a {
+    /*color: red;  Aqui tbm é usado para aplicar cor*/
+    text-decoration: none; /*Retira o sublinhado no nome*/
+}
+
+/*MENU*/
+
+/*BODY SITE*/
+
+.piloto {
+    background-color: rgb(202, 85, 79); /*Cor de fundo dentro da DIV*/
+}
+
+/*BODY SITE*/
+
